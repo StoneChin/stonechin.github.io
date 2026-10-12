@@ -1,6 +1,6 @@
 ---
 title: 色深和色度采样
-published: 2024-02-16
+published: 2024-02-17
 description: "Color Depth & Chroma Sampling"
 image: "./cover.jpg"
 tags: [音视频, note, Video]
